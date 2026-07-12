@@ -1,0 +1,6 @@
+{
+  "name": "e-Soal Edu",
+  "description": "Aplikasi penyusun kisi-kisi dan pembuatan soal berbasis Kurikulum Merdeka yang dikembangkan oleh Agud Edu Official.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
